@@ -56,6 +56,10 @@ Real problems I hit in the lab, how I found the root cause, and how I fixed it:
 
 - [DHCP reservation not applying to Ubuntu VM](./02-proxmox/troubleshooting-dhcp-reservation.md): DHCP, MAC addresses, netplan
 
+## 🔐 Security Hardening
+
+- [Securing SSH: key-based login only](./02-proxmox/securing-ssh.md): SSH keys, disabling password and root logins
+
 ---
 
 ## 🎯 Skills Practiced
